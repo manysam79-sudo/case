@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo y Compras — La Case</title>
+  <meta name="description" content="Selecciona tus frutas, verduras y abarrotes, ajusta la cantidad y envía tu lista de compra por WhatsApp.">
+  <link rel="icon" href="imagenes/Logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="contenedor header-inner">
+      <a href="index.html" class="marca">
+        <img src="imagenes/Logo.jpeg" alt="Logo La Case" class="marca-logo">
+        <div class="marca-texto">
+          <strong>La Case</strong>
+          <span>Frutas, Verduras y Abarrotes</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html" class="activo">Catálogo y Compras</a></li>
+          <li><a href="acerca.html">Acerca de / Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <button type="button" class="btn-carrito-header" id="btnAbrirCarrito" aria-label="Abrir carrito de compras">
+          <span>🛒</span>
+          <span class="btn-carrito-texto">Carrito</span>
+          <span class="carrito-contador">0</span>
+        </button>
+        <button type="button" class="btn-menu-movil" id="btnMenuMovil" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= CABECERA DE CATÁLOGO ================= -->
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <h1>Catálogo de Productos</h1>
+        <p>Añade las frutas, verduras y abarrotes que necesites. Luego abre tu carrito para enviar el pedido directamente por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- ================= FILTROS Y LISTADO ================= -->
+    <section class="seccion" style="padding-top: 0;">
+      <div class="contenedor">
+        <div class="barra-controles">
+          <div class="filtros-categorias" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="btn-filtro activo" data-categoria="todos">Todos</button>
+            <button type="button" class="btn-filtro" data-categoria="verduras">🥦 Verduras</button>
+            <button type="button" class="btn-filtro" data-categoria="frutas">🍓 Frutas</button>
+            <button type="button" class="btn-filtro" data-categoria="abarrotes">🛒 Abarrotes</button>
+          </div>
+
+          <div class="buscador-caja">
+            <span class="buscador-icono" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="buscadorProductos"
+              placeholder="Buscar producto (ej. tomate, papa...)"
+              aria-label="Buscar producto"
+            >
+          </div>
+        </div>
+
+        <p class="resumen-resultados" id="resumenResultados">Cargando productos...</p>
+
+        <div class="grid-productos" id="gridCatalogo">
+          <!-- Productos renderizados dinámicamente desde datos/productos.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div>
+          <h4>La Case — Frutas, Verduras y Abarrotes</h4>
+          <p>Tu tienda de confianza con productos frescos seleccionados cada día, abarrotes y atención amable.</p>
+          <p style="margin-top: 10px;">💳 Pagos: <span data-dato="pagos">Efectivo, QR y Yape</span></p>
+        </div>
+
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo y Compras</a></li>
+            <li><a href="acerca.html">Acerca de y Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto y Redes</h4>
+          <ul>
+            <li>📍 <span data-dato="direccion"></span></li>
+            <li>🕒 <span data-dato="horarios"></span></li>
+            <li>
+              <a data-link="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a> ·
+              <a data-link="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a> ·
+              <a data-link="instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">© 2026 La Case · Venta de Frutas, Verduras y Abarrotes</div>
+    </div>
+  </footer>
+
+  <!-- ================= PANEL DEL CARRITO ================= -->
+  <div class="carrito-fondo" id="carritoFondo"></div>
+  <aside class="carrito-panel" id="carritoPanel" aria-label="Carrito de compras">
+    <div class="carrito-header">
+      <h2>🛒 Tu Lista de Compras</h2>
+      <button type="button" class="btn-cerrar-carrito" id="btnCerrarCarrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="carrito-lista" id="carritoLista"></div>
+
+    <div class="carrito-footer">
+      <div class="carrito-campos">
+        <input type="text" id="clienteNombre" placeholder="Tu nombre (opcional)">
+        <input type="text" id="clienteNota" placeholder="Nota o dirección (ej. retiro en tienda)">
+      </div>
+
+      <div class="carrito-total-fila">
+        <span>Total estimado:</span>
+        <span id="carritoTotal">Bs. 0.00</span>
+      </div>
+
+      <div class="carrito-botones">
+        <button type="button" class="btn btn-whatsapp" id="btnEnviarWhatsApp">
+          📲 Enviar pedido por WhatsApp
+        </button>
+        <button type="button" class="btn-vaciar" id="btnVaciarCarrito">Vaciar carrito</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Barra rápida en móvil -->
+  <button type="button" class="barra-carrito-movil" id="barraCarritoMovil">
+    <span id="barraCarritoTexto">Ver carrito (0)</span>
+    <span id="barraCarritoTotal">Bs. 0.00</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="datos/contacto.js"></script>
+  <script src="datos/productos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/nieve.js"></script>
+  <script src="js/navidad.js"></script>
+</body>
+</html>

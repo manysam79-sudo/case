@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acerca de y Contacto — La Case</title>
+  <meta name="description" content="Conoce la tienda La Case, dónde estamos ubicados, horarios de atención y nuestras redes: WhatsApp, Facebook e Instagram.">
+  <link rel="icon" href="imagenes/Logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="contenedor header-inner">
+      <a href="index.html" class="marca">
+        <img src="imagenes/Logo.jpeg" alt="Logo La Case" class="marca-logo">
+        <div class="marca-texto">
+          <strong>La Case</strong>
+          <span>Frutas, Verduras y Abarrotes</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo y Compras</a></li>
+          <li><a href="acerca.html" class="activo">Acerca de / Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <button type="button" class="btn-carrito-header" id="btnAbrirCarrito" aria-label="Abrir carrito de compras">
+          <span>🛒</span>
+          <span class="btn-carrito-texto">Carrito</span>
+          <span class="carrito-contador">0</span>
+        </button>
+        <button type="button" class="btn-menu-movil" id="btnMenuMovil" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= CABECERA ================= -->
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <h1>Acerca de La Case</h1>
+        <p>Somos tu tienda de barrio dedicada a ofrecer frutas y verduras frescas del día, junto con los abarrotes que tu familia necesita.</p>
+      </div>
+    </section>
+
+    <!-- ================= HISTORIA Y DATOS ================= -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="acerca-grid">
+          <div>
+            <span class="seccion-etiqueta">Quiénes Somos</span>
+            <h2 class="seccion-titulo">Calidad, frescura y trato cercano</h2>
+            <p style="margin-top: 14px; color: var(--texto-suave);">
+              En <strong>La Case</strong> seleccionamos cuidadosamente cada fruta y verdura para garantizar buen sabor y frescura.
+              Además, contamos con abarrotes, condimentos, bebidas frías y facilidades de pago para que hagas todas tus compras en un solo lugar.
+            </p>
+
+            <ul class="lista-info">
+              <li>
+                <span class="icono-info">📍</span>
+                <div>
+                  <strong>Dirección</strong>
+                  <span data-dato="direccion"></span><br>
+                  <small style="color: var(--texto-suave);" data-dato="referencia"></small>
+                </div>
+              </li>
+              <li>
+                <span class="icono-info">🕒</span>
+                <div>
+                  <strong>Horarios de atención</strong>
+                  <span data-dato="horarios"></span>
+                </div>
+              </li>
+              <li>
+                <span class="icono-info">💳</span>
+                <div>
+                  <strong>Formas de pago</strong>
+                  <span data-dato="pagos"></span>
+                </div>
+              </li>
+              <li>
+                <span class="icono-info">📞</span>
+                <div>
+                  <strong>WhatsApp / Teléfono</strong>
+                  <span data-dato="telefono"></span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="acerca-fotos">
+            <img src="imagenes/foto1.jpeg" alt="Fachada de La Case" class="foto-ancha">
+            <img src="imagenes/foto4.jpeg" alt="Interior de la tienda La Case">
+            <img src="imagenes/foto6.jpeg" alt="Ingreso de La Case">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REDES SOCIALES Y CONTACTO ================= -->
+    <section class="seccion franja-pasos">
+      <div class="contenedor">
+        <div class="seccion-cabecera centrada">
+          <span class="seccion-etiqueta">Contáctanos</span>
+          <h2 class="seccion-titulo">Encuéntranos en nuestras redes</h2>
+          <p class="seccion-subtitulo">Escríbenos para consultas, disponibilidad del día o haz tu pedido directo desde nuestro catálogo.</p>
+        </div>
+
+        <div class="redes-grid">
+          <!-- WhatsApp -->
+          <div class="red-card">
+            <div class="red-icono whatsapp" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.98.58 3.83 1.58 5.39L2.5 22l4.72-1.06a9.97 9.97 0 0 0 4.81 1.23c5.53 0 10.03-4.5 10.03-10.03S17.56 2 12.03 2zm5.84 14.17c-.24.69-1.42 1.32-1.97 1.4-.51.08-1.17.11-1.88-.12-.43-.14-.99-.32-1.71-.63-3.01-1.3-4.97-4.35-5.12-4.55-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.79 1.31 1.7 2.12 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.17 1.42z"/>
+              </svg>
+            </div>
+            <h3>WhatsApp</h3>
+            <p data-dato="telefono">+591 7000-0000</p>
+            <a data-link="whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              Chatear ahora
+            </a>
+          </div>
+
+          <!-- Facebook -->
+          <div class="red-card">
+            <div class="red-icono facebook" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.13A22.7 22.7 0 0 0 14.3 4c-2.46 0-4.14 1.5-4.14 4.25v2.35H7.4v3.2h2.76V22h3.34z"/>
+              </svg>
+            </div>
+            <h3>Facebook</h3>
+            <p data-dato="fb-usuario">@LaCaseFrutasyVerduras</p>
+            <a data-link="facebook" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primario" style="background: var(--facebook);">
+              Visitar página
+            </a>
+          </div>
+
+          <!-- Instagram -->
+          <div class="red-card">
+            <div class="red-icono instagram" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+              </svg>
+            </div>
+            <h3>Instagram</h3>
+            <p data-dato="ig-usuario">@lacase.verduras</p>
+            <a data-link="instagram" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primario" style="background: var(--instagram);">
+              Seguir en Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UBICACIÓN EN MAPA ================= -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="mapa-caja">
+          <div>
+            <span class="seccion-etiqueta">Dónde Estamos</span>
+            <h2 class="seccion-titulo">Visítanos en la tienda</h2>
+            <p style="color: var(--texto-suave); margin-top: 6px;">
+              <span data-dato="direccion"></span> — <span data-dato="referencia"></span>
+            </p>
+          </div>
+          <a data-link="mapa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-naranja">
+            🗺️ Abrir en Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div>
+          <h4>La Case — Frutas, Verduras y Abarrotes</h4>
+          <p>Tu tienda de confianza con productos frescos seleccionados cada día, abarrotes y atención amable.</p>
+          <p style="margin-top: 10px;">💳 Pagos: <span data-dato="pagos">Efectivo, QR y Yape</span></p>
+        </div>
+
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo y Compras</a></li>
+            <li><a href="acerca.html">Acerca de y Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto y Redes</h4>
+          <ul>
+            <li>📍 <span data-dato="direccion"></span></li>
+            <li>🕒 <span data-dato="horarios"></span></li>
+            <li>
+              <a data-link="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a> ·
+              <a data-link="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a> ·
+              <a data-link="instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">© 2026 La Case · Venta de Frutas, Verduras y Abarrotes</div>
+    </div>
+  </footer>
+
+  <!-- ================= PANEL DEL CARRITO ================= -->
+  <div class="carrito-fondo" id="carritoFondo"></div>
+  <aside class="carrito-panel" id="carritoPanel" aria-label="Carrito de compras">
+    <div class="carrito-header">
+      <h2>🛒 Tu Lista de Compras</h2>
+      <button type="button" class="btn-cerrar-carrito" id="btnCerrarCarrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="carrito-lista" id="carritoLista"></div>
+
+    <div class="carrito-footer">
+      <div class="carrito-campos">
+        <input type="text" id="clienteNombre" placeholder="Tu nombre (opcional)">
+        <input type="text" id="clienteNota" placeholder="Nota o dirección (ej. retiro en tienda)">
+      </div>
+
+      <div class="carrito-total-fila">
+        <span>Total estimado:</span>
+        <span id="carritoTotal">Bs. 0.00</span>
+      </div>
+
+      <div class="carrito-botones">
+        <button type="button" class="btn btn-whatsapp" id="btnEnviarWhatsApp">
+          📲 Enviar pedido por WhatsApp
+        </button>
+        <button type="button" class="btn-vaciar" id="btnVaciarCarrito">Vaciar carrito</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Barra rápida en móvil -->
+  <button type="button" class="barra-carrito-movil" id="barraCarritoMovil">
+    <span id="barraCarritoTexto">Ver carrito (0)</span>
+    <span id="barraCarritoTotal">Bs. 0.00</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="datos/contacto.js"></script>
+  <script src="datos/productos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/nieve.js"></script>
+  <script src="js/navidad.js"></script>
+</body>
+</html>

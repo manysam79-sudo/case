@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Case — Frutas, Verduras y Abarrotes</title>
+  <meta name="description" content="Tienda La Case: venta de frutas, verduras frescas y abarrotes. Arma tu lista de compras y envía tu pedido por WhatsApp.">
+  <link rel="icon" href="imagenes/Logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="contenedor header-inner">
+      <a href="index.html" class="marca">
+        <img src="imagenes/Logo.jpeg" alt="Logo La Case" class="marca-logo">
+        <div class="marca-texto">
+          <strong>La Case</strong>
+          <span>Frutas, Verduras y Abarrotes</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo y Compras</a></li>
+          <li><a href="acerca.html">Acerca de / Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <button type="button" class="btn-carrito-header" id="btnAbrirCarrito" aria-label="Abrir carrito de compras">
+          <span>🛒</span>
+          <span class="btn-carrito-texto">Carrito</span>
+          <span class="carrito-contador">0</span>
+        </button>
+        <button type="button" class="btn-menu-movil" id="btnMenuMovil" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SLIDER ================= -->
+    <section class="slider-seccion">
+      <div class="contenedor">
+        <div class="slider-marco" id="sliderMarco">
+          <div class="slider-pista" id="sliderPista">
+            <!-- Los slides se generan desde datos/contacto.js -->
+          </div>
+          <button type="button" class="slider-flecha slider-prev" id="sliderPrev" aria-label="Diapositiva anterior">‹</button>
+          <button type="button" class="slider-flecha slider-next" id="sliderNext" aria-label="Siguiente diapositiva">›</button>
+          <div class="slider-puntos" id="sliderPuntos"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORÍAS ================= -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cabecera">
+          <div>
+            <span class="seccion-etiqueta">Nuestros Pasillos</span>
+            <h2 class="seccion-titulo">Explora por categoría</h2>
+          </div>
+          <a href="catalogo.html" class="btn btn-contorno">Ver todo el catálogo</a>
+        </div>
+
+        <div class="grid-categorias">
+          <a href="catalogo.html?categoria=verduras" class="tarjeta-categoria">
+            <img src="imagenes/foto3.jpeg" alt="Verduras frescas en La Case">
+            <div class="tarjeta-categoria-overlay">
+              <h3>🥦 Verduras Frescas</h3>
+              <p>Tomate, papa, zanahoria, locoto, champiñones y más.</p>
+            </div>
+          </a>
+
+          <a href="catalogo.html?categoria=frutas" class="tarjeta-categoria">
+            <img src="imagenes/foto2.jpeg" alt="Frutas frescas en La Case">
+            <div class="tarjeta-categoria-overlay">
+              <h3>🍓 Frutas de Temporada</h3>
+              <p>Frutillas, plátano, piña, durazno, manzana y limones.</p>
+            </div>
+          </a>
+
+          <a href="catalogo.html?categoria=abarrotes" class="tarjeta-categoria">
+            <img src="imagenes/foto7.jpeg" alt="Abarrotes y bebidas en La Case">
+            <div class="tarjeta-categoria-overlay">
+              <h3>🛒 Abarrotes y Bebidas</h3>
+              <p>Fideos, arroz, aceite, condimentos y bebidas frías.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCTOS DESTACADOS ================= -->
+    <section class="seccion" style="padding-top: 10px;">
+      <div class="contenedor">
+        <div class="seccion-cabecera">
+          <div>
+            <span class="seccion-etiqueta">Lo más pedido</span>
+            <h2 class="seccion-titulo">Productos destacados del día</h2>
+          </div>
+          <a href="catalogo.html" class="btn btn-primario">Ir a comprar →</a>
+        </div>
+
+        <div class="grid-productos" id="productosDestacados">
+          <!-- Se carga automáticamente desde datos/productos.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CÓMO PEDIR ================= -->
+    <section class="seccion franja-pasos">
+      <div class="contenedor">
+        <div class="seccion-cabecera centrada">
+          <span class="seccion-etiqueta">Rápido y Sencillo</span>
+          <h2 class="seccion-titulo">¿Cómo hacer tu pedido?</h2>
+          <p class="seccion-subtitulo">Prepara tu lista de compras en minutos y coordina directamente con nosotros por WhatsApp.</p>
+        </div>
+
+        <div class="grid-pasos">
+          <div class="paso-card">
+            <div class="paso-numero">1</div>
+            <h3>Elige tus productos</h3>
+            <p>Navega por nuestras frutas, verduras y abarrotes y selecciona todo lo que necesitas.</p>
+          </div>
+
+          <div class="paso-card">
+            <div class="paso-numero">2</div>
+            <h3>Ajusta las cantidades</h3>
+            <p>Sube o baja la cantidad de cada producto en tu carrito y revisa el total estimado.</p>
+          </div>
+
+          <div class="paso-card">
+            <div class="paso-numero">3</div>
+            <h3>Envía por WhatsApp</h3>
+            <p>Con un solo clic se genera tu lista ordenada y se envía directo a nuestro WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA DE LA TIENDA ================= -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cabecera">
+          <div>
+            <span class="seccion-etiqueta">Conoce nuestra tienda</span>
+            <h2 class="seccion-titulo">Frescura real cada mañana</h2>
+          </div>
+          <a href="acerca.html" class="btn btn-contorno">Ubicación y Contacto</a>
+        </div>
+
+        <div class="galeria-grid">
+          <div class="galeria-item">
+            <img src="imagenes/foto6.jpeg" alt="Entrada de la tienda La Case" loading="lazy">
+          </div>
+          <div class="galeria-item">
+            <img src="imagenes/foto5.jpeg" alt="Pasillo interior de La Case" loading="lazy">
+          </div>
+          <div class="galeria-item">
+            <img src="imagenes/foto8.jpeg" alt="Especias, piñas y balanza" loading="lazy">
+          </div>
+          <div class="galeria-item">
+            <img src="imagenes/foto9.jpeg" alt="Estantes de verduras frescas" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div>
+          <h4>La Case — Frutas, Verduras y Abarrotes</h4>
+          <p>Tu tienda de confianza con productos frescos seleccionados cada día, abarrotes y atención amable.</p>
+          <p style="margin-top: 10px;">💳 Pagos: <span data-dato="pagos">Efectivo, QR y Yape</span></p>
+        </div>
+
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo y Compras</a></li>
+            <li><a href="acerca.html">Acerca de y Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto y Redes</h4>
+          <ul>
+            <li>📍 <span data-dato="direccion"></span></li>
+            <li>🕒 <span data-dato="horarios"></span></li>
+            <li>
+              <a data-link="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a> ·
+              <a data-link="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a> ·
+              <a data-link="instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">© 2026 La Case · Venta de Frutas, Verduras y Abarrotes</div>
+    </div>
+  </footer>
+
+  <!-- ================= PANEL DEL CARRITO ================= -->
+  <div class="carrito-fondo" id="carritoFondo"></div>
+  <aside class="carrito-panel" id="carritoPanel" aria-label="Carrito de compras">
+    <div class="carrito-header">
+      <h2>🛒 Tu Lista de Compras</h2>
+      <button type="button" class="btn-cerrar-carrito" id="btnCerrarCarrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="carrito-lista" id="carritoLista"></div>
+
+    <div class="carrito-footer">
+      <div class="carrito-campos">
+        <input type="text" id="clienteNombre" placeholder="Tu nombre (opcional)">
+        <input type="text" id="clienteNota" placeholder="Nota o dirección (ej. retiro en tienda)">
+      </div>
+
+      <div class="carrito-total-fila">
+        <span>Total estimado:</span>
+        <span id="carritoTotal">Bs. 0.00</span>
+      </div>
+
+      <div class="carrito-botones">
+        <button type="button" class="btn btn-whatsapp" id="btnEnviarWhatsApp">
+          📲 Enviar pedido por WhatsApp
+        </button>
+        <button type="button" class="btn-vaciar" id="btnVaciarCarrito">Vaciar carrito</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Barra rápida en móvil -->
+  <button type="button" class="barra-carrito-movil" id="barraCarritoMovil">
+    <span id="barraCarritoTexto">Ver carrito (0)</span>
+    <span id="barraCarritoTotal">Bs. 0.00</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts (orden importante: primero contacto y productos, luego tienda y slider) -->
+  <script src="datos/contacto.js"></script>
+  <script src="datos/productos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/nieve.js"></script>
+  <script src="js/navidad.js"></script>
+</body>
+</html>

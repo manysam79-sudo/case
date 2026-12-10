@@ -1,0 +1,10 @@
+CARPETA DE FOTOS DE PRODUCTOS DEL CATÁLOGO
+==========================================
+
+Guarda aquí las fotos individuales de tus productos (por ejemplo: tomate.jpg, papa.png, frutilla.jpeg).
+
+Luego abre el archivo "datos/productos.js" y escribe únicamente el nombre del archivo en el campo "imagen", por ejemplo:
+
+  "imagen": "tomate.jpg"
+
+Si un producto todavía no tiene foto, deja "imagen": "" y se mostrará su tarjeta con emoji automáticamente.
